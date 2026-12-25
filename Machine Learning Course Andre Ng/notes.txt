@@ -1,0 +1,100 @@
+Machine earning is the science of getting computers to learn without being explicitly programmed
+Machine learning is a sub-field of AI 
+AGI 
+
+What is machine Learning?
+Field of study that gives computers the ability to learn without explicitly programmed
+
+Machine Learning Algorithms
+- Supervised learning (used most in real-world application, rapid advancements)
+- Unsupervised learning
+-Recommender systems
+-Reinforcement learning
+
+Supervised learning:
+Algorithms are learning like xinput -> y output label
+machine learns from being given 'right answers'
+
+Regression(type of supervised learning) 
+predicts a number infinitely many possible outputs
+
+Classification algorithms(type of supervised learning):
+Example: Breast cancer detection
+class=category
+Classification algorithms predict categories(cat or dog, benign or malignant,0,1,2)
+predicts small number of possible outputs
+
+It could be more than 2 inputs
+
+Unsupervised learning
+Data only comes with inpits x, but not output labels y
+Algorithm has to find structure in the data (Find something interesting in unlabeled data)
+
+
+clustering algorithm(example:google news) ---> Groups similar data points together
+Dna microarraw
+group customers into market commmunity
+
+Anomaly detection --- Find unusual data points
+
+Dimensionality reduction
+Compress data using fewer numbers
+
+
+Linear Regression with one variable
+
+Supervised learning model
+Data has 'right answers'
+Linear regression is an example of regression model
+
+categories predict cat or dog but small number of possible outputs
+
+- Feature (x) — an input variable, such as house size or number of bedrooms.
+- Label (y) — the actual value we want to predict, such as house price.
+- Sample — one observation, such as one house.
+- Dataset — a collection of observations.
+
+Regression - Predict a numerical quantity
+Classification - predict a category
+
+model - mathmatical function that transforms inputs into productions
+y hat = f(x) -> y hat represents a predicted value
+the simpliest model example: y hat = wx+b
+
+Loss function
+y = 150
+y hat = 130
+the prediction error is y hat - y = 130-150 = -20
+One common function is squared error
+L = (y hat -y)^2
+L = (-20)^2
+Why square the error?
+- Positive and negative errors cannot cancel each other out.
+- Larger errors receive a greater penalty.
+- The function is differentiable, which is useful for optimisation.
+
+Mean squared error is all squared errors divided by the number of squared errors
+
+Training : The process of learning model parametrs from data
+Inference: using a trained model to make predictions
+
+When you send a request to an LLM through an API, you are performing inference.You are not normally training that LLM
+
+no predefined labels → unsupervised learning.
+
+3. Cost function - numerical measurement of how bad our model is.
+Weight gradient: error * input total / Len
+Bias gradient: error total/length 
+
+Y' - yi	error  			prediction - actual
+(Y' - yi)xi			error * x
+Sum of weight contributions	dw += error * x
+Sum of bias contributions	db += error
+Average weight gradient		dw / len(X)
+Average bias gradient		db / len(X)
+
+6. Updating the parameters
+Wnew = w-a * J(w)'
+
+Training set - features, targets
+Learning algorithm -> f
